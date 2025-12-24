@@ -2,7 +2,7 @@
 
 A modern, responsive portfolio website built with vanilla HTML, CSS, and JavaScript. Showcases my skills, projects, and professional information with a sleek dark theme design.
 
-![Portfolio Preview](assets/img/home-perfil.png)
+![Portfolio Preview](assets/img/preview.png)
 
 ## ⚙️ How to Use
 
