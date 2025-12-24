@@ -1,0 +1,91 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+*.sublime-workspace
+*.sublime-project
+.atom/
+.project
+.classpath
+*.launch
+.settings/
+*.tern-port
+.vs/
+.vscode-test/
+
+# Node.js (if adding npm/nodejs in the future)
+node_modules/
+npm-debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Build Outputs (if adding build tools later)
+dist/
+build/
+out/
+*.min.js
+*.min.css
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.log
+*.orig
+
+# OS-specific
+Thumbs.db
+.DS_Store
+.AppleDouble
+
+# Sensitive Information
+*.pem
+*.key
+*.cert
+.aws/
+.ssh/
+
+# Local configuration files
+config.local.json
+secrets.json
+
+# Dependencies (backup folders)
+bower_components/
+
+# Development tools
+.debuginfo
+.sass-cache/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Misc
+.cache
+*.swp
+.eslintcache
